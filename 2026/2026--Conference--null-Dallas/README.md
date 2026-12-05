@@ -36,13 +36,13 @@ The evaluation uses Windows 11 25H2 x64 and a custom adversary prototype under u
 - [Shivam Dhar’s introduction to the Dallas chapter](https://www.linkedin.com/posts/shivamdhar_nulldallas-nullcommunity-cybersecurity-activity-7493663911867682816-ffJr)
 
 <p align="center">
-  <img src="image(20261205-172821).webp" width="600" alt="null Dallas announcement for Purple Teaming — Breaking &amp; Hardening">
+  <img src="photo_5231198608537889278_y.jpg" width="600" alt="null Dallas announcement for Purple Teaming — Breaking &amp; Hardening">
 </p>
 <p align="center">
-  <img src="image(20261205-172805).webp" width="500" alt="Speaker poster for Igor Korkin’s Windows desktop isolation talk">
+  <img src="photo_5206599647206515314_y.jpg" width="500" alt="Speaker poster for Igor Korkin’s Windows desktop isolation talk">
 </p>
 <p align="center">
-  <img src="image(20261205-172811).webp" width="600" alt="Meeting agenda listing Igor Korkin as the second technical speaker">
+  <img src="photo_5229130710633884692_w.jpg" width="600" alt="Meeting agenda listing Igor Korkin as the second technical speaker">
 </p>
 
 ## How to Cite
