@@ -29,11 +29,13 @@ A systematic treatment of research on OS kernel protection, memory, drivers, and
 ## Current Research and Talks
 
 ### 2025
+
 | Year | Work | Type | Venue |
 | :---: | --- | :---: | --- |
 | 2025 | [О подходе к защите приложений класса «менеджер паролей» от перехвата клавиатурного ввода](2025/2025--Conference--KIB-MEPhI--Academic/README.md) | Conference abstract | KIB-2025, MEPhI, Moscow, Russia |
 
 ### 2026
+
 | Year | Work | Type | Venue |
 | :---: | --- | :---: | --- |
 | 2026 | [Метод управления правами доступа к объектам рабочего стола Windows для защиты пользовательского ввода](2026/2026--Conference--MITSOBI--Academic/README.md) | Conference abstract | MITSOBI-2026, Saint Petersburg, Russia |
