@@ -10,8 +10,8 @@
 * **Pages:** 64–70
 * **Language:** Russian
 * **ISSN:** 2311-3456
-* [Full journal issue](./korkin_cyberrus_4(74).pdf)
-* [Публикация в РИНЦ](https://elibrary.ru/contents.asp?titleid=50036) [TODO: FIX]
+* [Full journal issue](./korkin_cyberrus_4(74)_2026.pdf)
+* [Публикация в РИНЦ](https://elibrary.ru/item.asp?id=92328277)
 
 ## How to Cite
 
@@ -33,7 +33,7 @@
 <table>
 <tr>
 <td>
-Korkin, I. Y., Tumanov, Y. M., & Dokuchaeva, O. N. (2026). Iskusstvennyy intellekt v arsenale narushitelya: analiz novykh vyzovov informatsionnoy bezopasnosti. <i>Voprosy kiberbezopasnosti, 4</i>(74), 64–70. https://doi.org/10.21681/2311-3456-2026-4-64-70
+Korkin, I. Y., Tumanov, Y. M., & Dokuchaeva, O. N. (2026). Artificial intelligence in the arsenal of an intruder: analysis of new challenges to information security. <i>Voprosy kiberbezopasnosti, 4</i>(74), 64–70. https://doi.org/10.21681/2311-3456-2026-4-64-70
 </td>
 </tr>
 </table>
