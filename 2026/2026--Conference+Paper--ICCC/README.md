@@ -19,8 +19,8 @@
 * **Title:** Capability Canaries for Windows GUI Isolation: Deception-Based Detection of Cross-Desktop Access
 * **Paper ID:** IC134
 * **Authors:** Igor Korkin
-* **Journal:** Big Data Integration and Artificial Intelligence in Medical Systems
-* **Journal Issue:** A special issue of Applied Sciences (ISSN 2076-3417). This special issue belongs to the section "Computing and Artificial Intelligence"
+* **Journal:** Applied Sciences
+* **Special issue:** Big Data Integration and Artificial Intelligence in Medical Systems (ISSN 2076-3417). This special issue belongs to the section "Computing and Artificial Intelligence"
 * **Journal Rank**: JCR - Q2 (Engineering, Multidisciplinary) / CiteScore - Q1 (General Engineering)
 * **Visibility**: indexed within Scopus, SCIE (Web of Science), Ei Compendex, Inspec, CAPlus / SciFinder, and other databases
 * **Issue:** XXX
