@@ -10,7 +10,7 @@
 * **Pages:** 125–131
 * **Language:** Russian
 * **ISSN:** 2311-3456
-* [Full journal issue](./korkin_cyberrus_6(76)_2026.pdf)
+* [Article PDF](./korkin_cyberrus_6(76)_2026.pdf)
 * [Публикация в РИНЦ](https://elibrary.ru/contents.asp?titleid=50036) [TODO: FIX]
 
 ## How to Cite
