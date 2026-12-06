@@ -73,6 +73,6 @@ This talk examines Windows desktop isolation from a Man-at-the-End (MATE) perspe
 
 We will then look at how real applications use desktop isolation and why simply creating a “secure” desktop is not a complete security boundary.
 
-The defensive part introduces DesktopRanger, an open-source research prototype that hardens Windows desktop isolation by controlling the protected desktop lifecycle: restrictive security descriptors, temporary access only during legitimate application launch, and Window Station-level control of desktop enumeration.
+The defensive part introduces [DesktopRanger](https://github.com/IgorKorkin/DesktopRanger), an open-source research prototype that hardens Windows desktop isolation by controlling the protected desktop lifecycle: restrictive security descriptors, temporary access only during legitimate application launch, and Window Station-level control of desktop enumeration.
 
 The evaluation uses Windows 11 25H2 x64 and a custom adversary prototype under user, administrator, and NT AUTHORITY\SYSTEM contexts. The result is a practical attack-and-defense story about turning an old Windows isolation primitive into a stronger boundary for sensitive user input.
