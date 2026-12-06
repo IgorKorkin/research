@@ -23,7 +23,7 @@
 * **Talk slot:** 15 minutes plus 5 minutes for Q&A
 * **Format:** live online via Zoom
 * **Language:** English
-* **Recording:** YouTube link.
+* **Recording:** YouTube link [TODO: FIX]
 * **Credential:** [View on Credsverse](https://credsverse.com/credentials/1693a19e-2a70-4804-9323-55b5bd56f6a2?preview=1)
 
 ## Official announcements and program
