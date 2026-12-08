@@ -32,23 +32,23 @@ A systematic treatment of research on OS kernel protection, memory, drivers, and
 
 | Year | Work | Type | Venue |
 | :---: | --- | :---: | --- |
-| 2025 | [О подходе к защите приложений класса «менеджер паролей» от перехвата клавиатурного ввода](2025/2025--Conference--KIB-MEPhI--Academic/README.md) | Conference abstract | KIB-2025, MEPhI, Moscow, Russia |
+| 2025 | [О подходе к защите приложений класса «менеджер паролей» от перехвата клавиатурного ввода](2025/2025--Conference--KIB-MEPhI--Academic/README.md) | Academic Conference | KIB-2025, MEPhI, Moscow, Russia |
 
 ### 2026
 
 | Year | Work | Type | Venue |
 | :---: | --- | :---: | --- |
-| 2026 | [Метод управления правами доступа к объектам рабочего стола Windows для защиты пользовательского ввода](2026/2026--Conference--MITSOBI--Academic/README.md) | Conference abstract | MITSOBI-2026, Saint Petersburg, Russia |
-| 2026 | [DesktopRanger Blocks Keystroke Spying: Hardening Windows Desktop Isolation](2026/2026--Conference--Pass-the-SALT/README.md) | Talk | Pass the SALT 2026, Lille, France |
-| 2026 | [Secure Desktop Is Not Secure: DesktopRanger Against High-Privilege Keyloggers](2026/2026--Conference--Standoff-Talks/README.md) | Talk | StandOff Talks 2026, Moscow, Russia |
+| 2026 | [Метод управления правами доступа к объектам рабочего стола Windows для защиты пользовательского ввода](2026/2026--Conference--MITSOBI--Academic/README.md) | Academic Conference | MITSOBI-2026, Saint Petersburg, Russia |
+| 2026 | [DesktopRanger Blocks Keystroke Spying: Hardening Windows Desktop Isolation](2026/2026--Conference--Pass-the-SALT/README.md) | Conference | Pass the SALT 2026, Lille, France |
+| 2026 | [Secure Desktop Is Not Secure: DesktopRanger Against High-Privilege Keyloggers](2026/2026--Conference--Standoff-Talks/README.md) | Conference | StandOff Talks 2026, Moscow, Russia |
 | 2026 | [Weaponizing Intelligence: AI in the Hacker's Arsenal](2026/2026--Paper--eForensics-HAKIN9/README.md) | Article | eForensics, Warsaw, Poland |
-| 2026 | [Beyond Secure Desktop: Abusing and Hardening Windows Desktop Isolation](2026/2026--Conference--OFFZONE/README.md) | Talk | OFFZONE 2026, Moscow, Russia |
-| 2026 | [Artificial Intelligence in the Arsenal of an Intruder: Analysis of New Challenges to Information Security](2026/2026--Paper--Cyberrus_4(74)/README.md)<br>Искусственный интеллект в арсенале нарушителя: анализ новых вызовов информационной безопасности | Paper | Voprosy kiberbezopasnosti, Moscow, Russia |
-| 2026 | [Техника защиты от установки процедур-перехватчиков посредством ограничения права DESKTOP_HOOKCONTROL](2026/2026--Conference--RI--Academic/README.md) | Conference abstract | RI-2026, Saint Petersburg, Russia |
-| 2026 | [When AI Agents Become Processes: Native Windows Isolation for Autonomous Code](2026/2026--Conference--KCON/README.md) | Talk | KCon 2026, Beijing, China |
-| 2026 | [Метод выявления атак на Windows Desktop с помощью объектов-приманок](2026/2026--Conference--KIB-MEPhI--Academic/README.md) | Conference abstract | KIB-2026, MEPhI, Moscow, Russia |
-| 2026 | [Эшелонированная защита доверенной интерактивной среды Windows в условиях привилегированного нарушителя](2026/2026--Conference--KIB-MEPhI--Academic/README.md) | Conference abstract | KIB-2026, MEPhI, Moscow, Russia |
-| 2026 | [Метод изолированного выполнения недоверенных процессов в защищённой интерактивной среде](2026/2026--Conference--KIB-MEPhI--Academic/README.md) | Conference abstract | KIB-2026, MEPhI, Moscow, Russia |
-| 2026 | [Beyond Secure Desktop: Breaking and Hardening Windows Desktop Isolation](2026/2026--Conference--null-Dallas/README.md) | Talk | null Dallas 2026, Dallas, Texas, USA |
-| 2026 | [Systematic analysis of keyboard input interception techniques and user input protection methods in Windows](2026/2026--Paper--Cyberrus_6(76)/README.md)<br>Системный анализ техник перехвата клавиатурного ввода и методов защиты пользовательского ввода в ОС Windows | Paper | Voprosy kiberbezopasnosti, Moscow, Russia |
-| 2026 | [Capability Canaries for Windows GUI Isolation: Deception-Based Detection of Cross-Desktop Access](2026/2026--Conference+Paper--ICCC/README.md) | Talk+Paper | ICCC 2026, Chengdu, China |
+| 2026 | [Beyond Secure Desktop: Abusing and Hardening Windows Desktop Isolation](2026/2026--Conference--OFFZONE/README.md) | Conference | OFFZONE 2026, Moscow, Russia |
+| 2026 | [Artificial Intelligence in the Arsenal of an Intruder: Analysis of New Challenges to Information Security](2026/2026--Paper--Cyberrus_4(74)/README.md)<br>Искусственный интеллект в арсенале нарушителя: анализ новых вызовов информационной безопасности | Academic Paper | Voprosy kiberbezopasnosti, Moscow, Russia |
+| 2026 | [Техника защиты от установки процедур-перехватчиков посредством ограничения права DESKTOP_HOOKCONTROL](2026/2026--Conference--RI--Academic/README.md) | Academic Conference | RI-2026, Saint Petersburg, Russia |
+| 2026 | [When AI Agents Become Processes: Native Windows Isolation for Autonomous Code](2026/2026--Conference--KCON/README.md) | Conference | KCon 2026, Beijing, China |
+| 2026 | [Метод выявления атак на Windows Desktop с помощью объектов-приманок](2026/2026--Conference--KIB-MEPhI--Academic/README.md) | Academic Conference | KIB-2026, MEPhI, Moscow, Russia |
+| 2026 | [Эшелонированная защита доверенной интерактивной среды Windows в условиях привилегированного нарушителя](2026/2026--Conference--KIB-MEPhI--Academic/README.md) | Academic Conference | KIB-2026, MEPhI, Moscow, Russia |
+| 2026 | [Метод изолированного выполнения недоверенных процессов в защищённой интерактивной среде](2026/2026--Conference--KIB-MEPhI--Academic/README.md) | Academic Conference | KIB-2026, MEPhI, Moscow, Russia |
+| 2026 | [Beyond Secure Desktop: Breaking and Hardening Windows Desktop Isolation](2026/2026--Conference--null-Dallas/README.md) | Conference | null Dallas 2026, Dallas, Texas, USA |
+| 2026 | [Systematic analysis of keyboard input interception techniques and user input protection methods in Windows](2026/2026--Paper--Cyberrus_6(76)/README.md)<br>Системный анализ техник перехвата клавиатурного ввода и методов защиты пользовательского ввода в ОС Windows | Academic Paper | Voprosy kiberbezopasnosti, Moscow, Russia |
+| 2026 | [Capability Canaries for Windows GUI Isolation: Deception-Based Detection of Cross-Desktop Access](2026/2026--Conference+Paper--ICCC/README.md) | Conference+Paper | ICCC 2026, Chengdu, China |
