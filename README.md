@@ -22,9 +22,9 @@ A complete chronology of earlier publications, talks, and research projects is a
 
 A systematic treatment of research on OS kernel protection, memory, drivers, and techniques for detecting hidden code under active adversarial countermeasures.
 
-| Year | Publication | Publisher |
-| :---: | --- | --- |
-| 2026 | [Защита ядра операционных систем в условиях противодействия](https://igorkorkin.github.io/monograph/)<br>*Kernel Protection of Operating Systems Under Countermeasures* | INFRA-M |
+| Year | Publication | Type | Publisher |
+| :---: | --- | :---: | --- |
+| 2026 | [Защита ядра операционных систем в условиях противодействия](https://igorkorkin.github.io/monograph/)<br>*Kernel Protection of Operating Systems Under Countermeasures* | Academic Book | INFRA-M, Moscow, Russia |
 
 ## Current Research and Talks
 
