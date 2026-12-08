@@ -12,7 +12,7 @@
 * **Format:** live online via Zoom
 * **Language:** English
 * **Recording:** YouTube link [TODO: FIX]
-* **Conference-Program** [Conference-Program](./ICCC2026-Conference-Program-simple.pdf)
+* **Conference-Program** [Conference-Program](./ICCC2026-Conference-Program.pdf)
 
 ## Paper Publication
 
